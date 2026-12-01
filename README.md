@@ -32,19 +32,19 @@ Para tomar captura de página completa en DevTools: `Ctrl + Shift + P` (en Mac `
 
 1. **¿Por qué el sitio original se veía diminuto o con barra horizontal en el celular? Menciona las dos causas que corregiste.**
 
-   _Tu respuesta:_
+   _Tu respuesta:_Causas en celular: qué faltaba en el <head> y qué tenía de malo el ancho de .contenedor.
 
 2. **¿En qué parte del sitio elegiste Flexbox y en cuál Grid? Explica el criterio que usaste (una dimensión vs. dos dimensiones).**
 
-   _Tu respuesta:_
+   _Tu respuesta:_Flexbox vs. Grid: en qué secciones usaste cada uno y por qué (una dimensión o dos).
 
 3. **¿Qué hace exactamente `repeat(auto-fit, minmax(240px, 1fr))`? Explícalo como si se lo contaras a un compañero que faltó.**
 
-   _Tu respuesta:_
+   _Tu respuesta:_repeat(auto-fit, minmax(240px, 1fr)): cómo se lo explicarías a un compañero que faltó.
 
 4. **¿Qué fue lo que más te costó y cómo lo resolviste? (qué recurso usaste: tutorial, hoja de referencia, checklist de errores, laboratorio, un compañero)**
 
-   _Tu respuesta:_
+   _Tu respuesta:_Lo que más te costó: qué fue y qué recurso usaste (tutorial, hoja de referencia, checklist, laboratorio o un compañero).
 
 ---
 *Conecta TI 2026 es un evento ficticio creado con fines didácticos. Prof. Alonso · Tecnologías de Información*
